@@ -1,5 +1,5 @@
 {
-  "ModID": "efficient-lavender-farms",
+  "ModID": "efficient-lavender-farms-scaledape",
   "Version": "1.0.0",
   "Anno": 8,
   "Difficulty": "easier",
@@ -9,6 +9,6 @@
   "Category": {
     "English": "Mod"
   },
-  "CreatorName": "Bodine",
+  "CreatorName": "scaledape",
   "CreatorContact": "Discord @bodine"
 }
